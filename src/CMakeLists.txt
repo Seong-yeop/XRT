@@ -70,6 +70,8 @@ if (${XRT_NATIVE_BUILD} STREQUAL "no")
   set (CMAKE_INSTALL_PREFIX "/usr")
 endif()
 
+
+
 # Enable AIE even on x86.  This is POC, once
 # complete we will remove the need for these
 # macros and defines.
@@ -123,3 +125,31 @@ if (${XRT_NATIVE_BUILD} STREQUAL "yes")
 else()
   include(CMake/embedded_system.cmake)
 endif()
+
+#find_package( absl REQUIRED )
+#find_package(protobuf REQUIRED)
+#find_package(protobuf REQUIRED CONFIG)
+#target_link_libraries(protobuf absl)
+
+#find_library(PROTOBUF_LIBRARY NAMES protobuf PATHS /usr/local/lib)
+set(PROTOBUF_LIB_DIR "/home/csl/heejae/protobuf-3.7.0/src/.libs")
+set(PROTOBUF_INCLUDE_DIR "/home/csl/heejae/protobuf-3.7.0/src")
+include_directories(/home/csl/heejae/protobuf-3.7.0/src/.libs)
+link_directories(/home/csl/heejae/protobuf-3.7.0/src/.libs)
+
+
+
+
+#find_package(Protobuf REQUIRED)
+
+# Include protobuf headers
+#include_directories(${Protobuf_INCLUDE_DIRS})
+
+# Link protobuf library
+#target_link_libraries(XRT ${Protobuf_LIBRARIES} absl)
+
+#target_link_libraries(
+#    ${Protobuf_LIBRARIES}
+#    absl::log_internal_message
+#    absl::log_internal_check_op
+#)

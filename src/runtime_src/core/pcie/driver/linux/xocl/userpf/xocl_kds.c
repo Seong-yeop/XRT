@@ -885,7 +885,7 @@ int xocl_create_client(struct xocl_dev *xdev, void **priv)
 	*priv = client;
 
 out:
-	userpf_info(xdev, "created KDS client for pid(%d), ret: %d\n",
+	userpf_info(xdev, "created KDS client < debug kernel> for pid(%d), ret: %d\n",
 		    pid_nr(task_tgid(current)), ret);
 	return ret;
 }

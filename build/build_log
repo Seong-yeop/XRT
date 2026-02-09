@@ -1,0 +1,259 @@
+cmake -DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_BUILD_TYPE=Debug ../../src
+-- Looking for DRM - found at /usr 2.4.107
+-- Looking for OPENCL - found at /usr 2.1 /usr/include
+-- Looking for GIT - found at /usr/bin/git
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0") found components: system filesystem program_options
+-- RapidJSON found. Headers: /usr/include
+-- Could NOT find GTest (missing: GTEST_LIBRARY GTEST_INCLUDE_DIR GTEST_MAIN_LIBRARY) 
+-- GTest was not found, skipping generation of test executables
+-- Found Boost: /usr/lib/x86_64-linux-gnu/cmake/Boost-1.71.0/BoostConfig.cmake (found version "1.71.0") found components: filesystem system program_options
+-- Found pybind11: /usr/local/lib/python3.8/dist-packages/pybind11/include (found version "2.13.6")
+-- Coverity tool not found and will be skipped
+-- Configuring done (3.8s)
+-- Generating done (0.4s)
+-- Build files have been written to: /home/csl/heejae/XRT/build/Debug
+make -j 40  DESTDIR=/home/csl/heejae/XRT/build/Debug install
+[  0%] Extracting U50 board support packet for ERT scheduler
+[  0%] Extracting LEGACY board support packet for ERT scheduler
+[  0%] Extracting V30 board support packet for ERT scheduler
+[  0%] Built target core_pciecommon_objects
+[  0%] Built target pcie_emulation_generated_code
+[  1%] Extracting V20 board support packet for ERT scheduler
+[  1%] Built target sch_objects
+[  2%] Built target sch_objects_v30
+[  2%] Built target container_plugin
+[  2%] Building CXX object runtime_src/core/common/CMakeFiles/core_common_objects.dir/scheduler.cpp.o
+[  2%] Built target xbflash.qspi
+[  3%] Built target xbflash
+[  4%] Built target sched_em
+[  4%] Built target sched_em_v30
+[  4%] Built target azure_plugin
+[  4%] Building CXX object xma/src/xmaplugin/CMakeFiles/xma2plugin.dir/xma_utils.cpp.o
+[  4%] Building CXX object runtime_src/core/pcie/tools/cloud-daemon/aws/CMakeFiles/aws_plugin.dir/aws_dev.cpp.o
+[  4%] Built target validate.exe
+[  4%] Building CXX object xma/src/xmaplugin/CMakeFiles/xma2plugin.dir/xmaplugin.cpp.o
+[  5%] Built target core_pcielinux_plugin_xdp_objects
+[  6%] Built target kernel_bw.exe
+[  7%] Built target hostmemory.exe
+[  7%] Built target common_em_objects
+[  7%] Building CXX object runtime_src/xrt/CMakeFiles/xrt++_static.dir/device/device.cpp.o
+[  7%] Building CXX object runtime_src/xrt/CMakeFiles/xrt++_static.dir/device/hal2.cpp.o
+[  7%] Building CXX object runtime_src/xrt/CMakeFiles/xrt++_static.dir/device/hal_static.cpp.o
+[  8%] Building CXX object runtime_src/xrt/CMakeFiles/xrt++_static.dir/xrt++/xrtexec.cpp.o
+[  8%] Generating binary for ERT scheduler
+[  8%] Building CXX object runtime_src/core/pcie/linux/CMakeFiles/core_pcielinux_objects.dir/__/common/aie_stubs.cpp.o
+[  8%] Building CXX object runtime_src/core/pcie/linux/CMakeFiles/core_pcielinux_objects.dir/__/common/system_pcie.cpp.o
+[  8%] Building CXX object runtime_src/core/pcie/linux/CMakeFiles/core_pcielinux_objects.dir/__/common/device_pcie.cpp.o
+[  8%] Building CXX object runtime_src/core/pcie/linux/CMakeFiles/core_pcielinux_objects.dir/debug.cpp.o
+[  8%] Building CXX object runtime_src/core/pcie/linux/CMakeFiles/core_pcielinux_objects.dir/device_linux.cpp.o
+[  8%] Building CXX object runtime_src/core/pcie/linux/CMakeFiles/core_pcielinux_objects.dir/shim.cpp.o
+[  8%] Building CXX object runtime_src/core/pcie/linux/CMakeFiles/core_pcielinux_objects.dir/system_linux.cpp.o
+[  8%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xma_utils.cpp.o
+[  8%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmaadmin.cpp.o
+[  8%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmaapi.cpp.o
+[  9%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmadecoder.cpp.o
+[  9%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmabuffer.cpp.o
+[  9%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmaencoder.cpp.o
+[  9%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmahw.cpp.o
+[  9%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmahw_hal.cpp.o
+[  9%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmafilter.cpp.o
+[  9%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmakernel.cpp.o
+[  9%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmalogger.cpp.o
+[ 10%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmascaler.cpp.o
+[ 10%] Building CXX object xma/src/xmaapi/CMakeFiles/xma2api.dir/xmaxclbin.cpp.o
+[ 10%] Generating binary for ERT scheduler
+[ 10%] Generating binary for ERT scheduler
+[ 10%] Generating binary for ERT scheduler
+[ 10%] Building CXX object runtime_src/core/pcie/emulation/cpu_em/CMakeFiles/sw_emu_objects.dir/__/__/common/device_pcie.cpp.o
+[ 10%] Building CXX object runtime_src/core/pcie/emulation/cpu_em/CMakeFiles/sw_emu_objects.dir/__/__/common/system_pcie.cpp.o
+[ 12%] Built target xbflash2
+[ 12%] Building CXX object runtime_src/core/pcie/emulation/cpu_em/CMakeFiles/sw_emu_objects.dir/generic_pcie_hal2/device_swemu.cxx.o
+[ 12%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/__/__/common/aie_stubs.cpp.o
+[ 12%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/context_mgr.cpp.o
+[ 12%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/context_mgr.cpp.o
+[ 12%] Building CXX object runtime_src/tools/xclbinutil/CMakeFiles/xclbinutil.dir/FormattedOutput.cxx.o
+[ 12%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/kds.cpp.o
+[ 12%] Building CXX object runtime_src/core/pcie/emulation/cpu_em/CMakeFiles/sw_emu_objects.dir/generic_pcie_hal2/halapi.cxx.o
+[ 12%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/__/__/common/device_pcie.cpp.o
+[ 12%] Built target scheduler
+[ 12%] Built target ert
+[ 12%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/__/__/common/system_pcie.cpp.o
+[ 12%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clBuildProgram.cpp.o
+[ 12%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCompileProgram.cpp.o
+[ 12%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/generic_pcie_hal2/debug.cxx.o
+[ 13%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/generic_pcie_hal2/device_hwemu.cxx.o
+[ 13%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/generic_pcie_hal2/halapi.cxx.o
+[ 13%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/generic_pcie_hal2/mbscheduler.cxx.o
+[ 13%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/generic_pcie_hal2/mbscheduler_hwemu.cxx.o
+[ 13%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/generic_pcie_hal2/shim.cxx.o
+[ 13%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/generic_pcie_hal2/system_hwemu.cxx.o
+[ 13%] Built target core_common_objects
+[ 13%] Building CXX object runtime_src/core/pcie/emulation/hw_em/CMakeFiles/hw_emu_objects.dir/generic_pcie_hal2/xgq_hwemu.cxx.o
+[ 14%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateBuffer.cpp.o
+[ 15%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/sws.cpp.o
+[ 15%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/xrt_bo.cpp.o
+[ 15%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/kds.cpp.o
+[ 15%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/xrt_device.cpp.o
+[ 15%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/xrt_error.cpp.o
+[ 16%] Built target aws_plugin
+[ 16%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/xrt_ip.cpp.o
+[ 16%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/xrt_kernel.cpp.o
+[ 16%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/sws.cpp.o
+[ 17%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/xrt_bo.cpp.o
+[ 17%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/xrt_device.cpp.o
+[ 17%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/xrt_system.cpp.o
+[ 17%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/xrt_xclbin.cpp.o
+[ 18%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/debug_ip.cpp.o
+[ 18%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/device.cpp.o
+[ 18%] Linking CXX shared library libxma2plugin.so
+[ 18%] Built target xma2plugin
+[ 18%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/info_aie.cpp.o
+[ 18%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/info_memory.cpp.o
+[ 18%] Building CXX object runtime_src/core/pcie/emulation/cpu_em/CMakeFiles/sw_emu_objects.dir/generic_pcie_hal2/shim.cxx.o
+[ 18%] Building CXX object runtime_src/core/pcie/emulation/cpu_em/CMakeFiles/sw_emu_objects.dir/generic_pcie_hal2/swscheduler.cxx.o
+[ 18%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateCommandQueue.cpp.o
+[ 18%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/xrt_error.cpp.o
+[ 19%] Building CXX object runtime_src/core/pcie/emulation/cpu_em/CMakeFiles/sw_emu_objects.dir/generic_pcie_hal2/system_swemu.cxx.o
+[ 19%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateContext.cpp.o
+[ 19%] Linking CXX static library libxrt++_static.a
+[ 19%] Built target xrt++_static
+[ 19%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateContextFromType.cpp.o
+[ 19%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateImage.cpp.o
+[ 19%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateImage2D.cpp.o
+[ 19%] Linking CXX shared library libxma2api.so
+[ 19%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateImage3D.cpp.o
+[ 19%] Built target xma2api
+[ 19%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateKernel.cpp.o
+[ 19%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/info_platform.cpp.o
+[ 19%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/info_vmr.cpp.o
+[ 19%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/message.cpp.o
+[ 19%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/xrt_ip.cpp.o
+[ 19%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/xrt_kernel.cpp.o
+[ 19%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/sensor.cpp.o
+[ 20%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateKernelsInProgram.cpp.o
+[ 20%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreatePipe.cpp.o
+[ 20%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/system.cpp.o
+[ 20%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateProgramWithBinary.cpp.o
+[ 21%] Building CXX object runtime_src/tools/xclbinutil/CMakeFiles/xclbinutil.dir/SectionBuildMetadata.cxx.o
+[ 21%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/utils.cpp.o
+[ 22%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/xclbin_swemu.cpp.o
+[ 22%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateProgramWithBuiltInKernels.cpp.o
+[ 22%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/xrt_system.cpp.o
+[ 22%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil.dir/api/aie/xrt_graph.cpp.o
+[ 22%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/xrt_xclbin.cpp.o
+[ 22%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/debug_ip.cpp.o
+[ 22%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateProgramWithSource.cpp.o
+[ 23%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/device.cpp.o
+[ 23%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateSampler.cpp.o
+[ 23%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateSubBuffer.cpp.o
+[ 23%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateSubDevices.cpp.o
+[ 23%] Building CXX object runtime_src/tools/xclbinutil/CMakeFiles/xclbinutil.dir/XclBinClass.cxx.o
+[ 24%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clCreateUserEvent.cpp.o
+[ 24%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueBarrier.cpp.o
+[ 24%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/info_aie.cpp.o
+[ 24%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueBarrierWithWaitList.cpp.o
+[ 24%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueCopyBuffer.cpp.o
+[ 24%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueCopyBufferRect.cpp.o
+[ 24%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueCopyBufferToImage.cpp.o
+[ 24%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/info_memory.cpp.o
+[ 24%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/info_platform.cpp.o
+[ 24%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/info_vmr.cpp.o
+[ 24%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueCopyImage.cpp.o
+[ 24%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueCopyImageToBuffer.cpp.o
+[ 24%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/message.cpp.o
+[ 25%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueFillBuffer.cpp.o
+[ 25%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueFillImage.cpp.o
+[ 25%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueMapBuffer.cpp.o
+[ 25%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueMapImage.cpp.o
+[ 25%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/sensor.cpp.o
+[ 25%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueMarker.cpp.o
+[ 25%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/system.cpp.o
+[ 25%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueMarkerWithWaitList.cpp.o
+[ 25%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/utils.cpp.o
+[ 25%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/xclbin_swemu.cpp.o
+[ 26%] Building CXX object runtime_src/core/common/CMakeFiles/xrt_coreutil_static.dir/api/aie/xrt_graph.cpp.o
+[ 26%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueMigrateMemObjects.cpp.o
+[ 26%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueNDRangeKernel.cpp.o
+[ 27%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueNativeKernel.cpp.o
+[ 27%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueReadBuffer.cpp.o
+[ 27%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueReadBufferRect.cpp.o
+[ 27%] Linking CXX shared library libxrt_coreutil.so
+[ 27%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueReadImage.cpp.o
+[ 27%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueSVMMap.cpp.o
+[ 27%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueSVMUnmap.cpp.o
+[ 27%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueTask.cpp.o
+[ 27%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueUnmapMemObject.cpp.o
+[ 28%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueWaitForEvents.cpp.o
+[ 28%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueWriteBuffer.cpp.o
+[ 28%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueWriteBufferRect.cpp.o
+[ 28%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clEnqueueWriteImage.cpp.o
+[ 28%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clFinish.cpp.o
+[ 28%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clFlush.cpp.o
+[ 28%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetCommandQueueInfo.cpp.o
+[ 28%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetContextInfo.cpp.o
+[ 29%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetDeviceIDs.cpp.o
+[ 29%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetDeviceInfo.cpp.o
+[ 29%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetEventInfo.cpp.o
+[ 31%] Built target xrt_coreutil
+[ 31%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetEventProfilingInfo.cpp.o
+[ 31%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetExtensionFunctionAddress.cpp.o
+[ 31%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetExtensionFunctionAddressForPlatform.cpp.o
+[ 31%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetImageInfo.cpp.o
+[ 31%] Building CXX object runtime_src/xdp/CMakeFiles/xdp_core.dir/profile/database/database.cpp.o
+[ 31%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetKernelArgInfo.cpp.o
+[ 32%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetKernelInfo.cpp.o
+[ 32%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetKernelWorkGroupInfo.cpp.o
+[ 32%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetMemObjectInfo.cpp.o
+[ 32%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetPipeInfo.cpp.o
+[ 32%] Built target sw_emu_objects
+[ 32%] Building CXX object runtime_src/xrt/CMakeFiles/xrt++.dir/device/device.cpp.o
+[ 32%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetPlatformIDs.cpp.o
+[ 32%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetPlatformInfo.cpp.o
+[ 32%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetProgramBuildInfo.cpp.o
+[ 33%] Built target hw_emu_objects
+[ 34%] Built target common_em
+[ 34%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetProgramInfo.cpp.o
+[ 35%] Linking CXX static library libxrt_swemu_static.a
+[ 36%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetSamplerInfo.cpp.o
+[ 36%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clGetSupportedImageFormats.cpp.o
+[ 36%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clLinkProgram.cpp.o
+[ 36%] Linking CXX static library libxrt_hwemu_static.a
+[ 36%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clReleaseCommandQueue.cpp.o
+[ 37%] Linking CXX executable xclbinutil
+[ 37%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clReleaseContext.cpp.o
+[ 38%] Building CXX object runtime_src/core/pcie/noop/CMakeFiles/xrt_noop.dir/__/common/aie_stubs.cpp.o
+[ 38%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clReleaseDevice.cpp.o
+[ 38%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clReleaseEvent.cpp.o
+[ 38%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clReleaseKernel.cpp.o
+[ 39%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clReleaseMemObject.cpp.o
+[ 39%] Built target xrt_swemu_static
+[ 39%] Building CXX object python/pybind11/CMakeFiles/pyxrt.dir/src/pyxrt.cpp.o
+[ 39%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clReleaseProgram.cpp.o
+[ 39%] Built target xrt_hwemu_static
+[ 39%] Linking CXX shared library libxrt_hwemu.so
+[ 39%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clReleaseSampler.cpp.o
+[ 39%] Linking CXX static library libxrt_coreutil_static.a
+[ 39%] Building CXX object runtime_src/core/pcie/noop/CMakeFiles/xrt_noop.dir/__/common/device_pcie.cpp.o
+[ 39%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clRetainCommandQueue.cpp.o
+[ 39%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clRetainContext.cpp.o
+[ 39%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clRetainDevice.cpp.o
+[ 39%] Building CXX object runtime_src/xdp/CMakeFiles/xdp_core.dir/profile/database/dynamic_event_database.cpp.o
+[ 39%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clRetainEvent.cpp.o
+[ 39%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clRetainKernel.cpp.o
+[ 40%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clRetainMemObject.cpp.o
+[ 40%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clRetainProgram.cpp.o
+[ 40%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clRetainSampler.cpp.o
+[ 40%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clSVMAlloc.cpp.o
+[ 40%] Building CXX object runtime_src/xdp/CMakeFiles/xdp_core.dir/profile/database/events/creator/aie_trace_data_logger.cpp.o
+[ 40%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clSVMFree.cpp.o
+[ 40%] Building CXX object runtime_src/xrt/CMakeFiles/xrt++.dir/device/hal.cpp.o
+[ 41%] Building CXX object runtime_src/xdp/CMakeFiles/xdp_core.dir/profile/database/events/device_events.cpp.o
+[ 43%] Built target xrt_coreutil_static
+[ 43%] Linking CXX shared library libxrt_swemu.so
+[ 43%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clSetCommandQueueProperty.cpp.o
+[ 43%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clSetEventCallback.cpp.o
+[ 43%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clSetKernelArg.cpp.o
+[ 44%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clSetKernelArgSVMPointer.cpp.o
+[ 44%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clSetMemObjectDestructorCallback.cpp.o
+[ 49%] Built target xclbinutil
+[ 49%] Building CXX object runtime_src/xocl/CMakeFiles/xocl.dir/api/clSetPrintfCallback.cpp.o

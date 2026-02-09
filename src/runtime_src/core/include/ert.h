@@ -767,6 +767,7 @@ static inline void
 ert_fill_copybo_cmd(struct ert_start_copybo_cmd *pkt, uint32_t src_bo,
   uint32_t dst_bo, uint64_t src_offset, uint64_t dst_offset, uint32_t size)
 {
+ 
   pkt->state = ERT_CMD_STATE_NEW;
   pkt->extra_cu_masks = 3;
   pkt->count = 16;

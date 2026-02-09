@@ -891,7 +891,7 @@ int shim::m2mCopyBO(unsigned int dst_bo_handle,
 	    .dst_offset = dst_offset,
 	    .src_offset = src_offset,
     };
-
+    xrt_logmsg(XRT_ERROR, "%s:Called m2mCopyBO\n", __func__);
     return mDev->ioctl(mUserHandle, DRM_IOCTL_XOCL_COPY_BO, &m2m) ? -errno : 0;
 }
 
@@ -902,6 +902,7 @@ int shim::xclCopyBO(unsigned int dst_bo_handle,
     unsigned int src_bo_handle, size_t size, size_t dst_offset,
     size_t src_offset)
 {
+    xrt_logmsg(XRT_ERROR, "%s: m2mcopybo? %d\n", __func__, !mDev->get_sysfs_path("m2m", "").empty());
     return (!mDev->get_sysfs_path("m2m", "").empty()) ?
         m2mCopyBO(dst_bo_handle, src_bo_handle, size, dst_offset, src_offset) :
         execbufCopyBO(dst_bo_handle, src_bo_handle, size, dst_offset, src_offset);
@@ -1217,13 +1218,23 @@ int shim::cmaEnable(bool enable, uint64_t size)
         if (allocated_size == size)
             return ret;
 
+
         cma_info.total_size = size;
         cma_info.entry_num = page_num;
+
+#define DEBUG
+#ifdef DEBUG
+        std::cout << boost::format("\nAllocating CMB memory (size): %lu successfully\n") % (size);
+        std::cout << boost::format("\nAllocating CMB memory (page_num): %lu successfully\n") % (page_num);
+#endif
 
         cma_info.user_addr = (uint64_t *)alloca(sizeof(uint64_t)*page_num);
 
         for (uint32_t i = 0; i < page_num; ++i) {
             void *addr_local = mmap(0x0, page_sz, PROT_READ | PROT_WRITE, MAP_PRIVATE | MAP_ANONYMOUS | MAP_HUGETLB | hugepage_flag << MAP_HUGE_SHIFT, 0, 0);
+#ifdef DEBUG
+            std::cout << boost::format("\nAllocating CMB memory (addr_local): %p successfully\n") % (addr_local);
+#endif
 
             if (addr_local == MAP_FAILED) {
                 ret = -ENOMEM;
@@ -1234,6 +1245,9 @@ int shim::cmaEnable(bool enable, uint64_t size)
         }
 
         if (!ret) {
+#ifdef DEBUG
+            std::cout << boost::format("\nAllocating CMB memory (cma_info): %p successfully\n") % (&cma_info);
+#endif
             ret = mDev->ioctl(mUserHandle, DRM_IOCTL_XOCL_ALLOC_CMA, &cma_info);
             if (ret)
                     ret = -errno;

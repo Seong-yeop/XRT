@@ -263,7 +263,7 @@ static bool xclbin_downloaded(struct xocl_dev *xdev, xuid_t *xclbin_id)
 
 	if (downloaded_xclbin && uuid_equal(downloaded_xclbin, xclbin_id)) {
 		ret = true;
-		userpf_info(xdev, "xclbin is already downloaded\n");
+		userpf_info(xdev, "xclbin is already downloaded < debug kernel> \n");
 	}
 	XOCL_PUT_XCLBIN_ID(xdev);
 
@@ -568,6 +568,8 @@ int xocl_read_axlf_ioctl(struct drm_device *dev,
 	struct xocl_drm *drm_p = dev->dev_private;
 	struct xocl_dev *xdev = drm_p->xdev;
 	int err = 0;
+
+	userpf_info(xdev, "xocl_read_axlf_ioctl called");
 
 	mutex_lock(&xdev->dev_lock);
 	err = xocl_read_axlf_helper(drm_p, axlf_obj_ptr);

@@ -87,7 +87,7 @@ nobuild=0
 noctest=0
 static_boost=""
 ertfw=""
-cmake_flags="-DCMAKE_EXPORT_COMPILE_COMMANDS=ON"
+cmake_flags="-DCMAKE_EXPORT_COMPILE_COMMANDS=ON -DCMAKE_POSITION_INDEPENDENT_CODE=ON"
 
 while [ $# -gt 0 ]; do
     case "$1" in

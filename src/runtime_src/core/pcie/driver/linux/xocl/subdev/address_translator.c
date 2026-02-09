@@ -150,6 +150,13 @@ static int addr_translator_set_page_table(struct platform_device *pdev, uint64_t
 			goto done;
 		}
 	}
+	phys_addrs[0] = 0xee600000; // FADU
+	// phys_addrs[0] = 0xaae10000; // INTEL
+
+	xocl_info(&pdev->dev, " num %d, entry_sz %lld, phys_addrs[0] 0x%llx", num, entry_sz, phys_addrs[0]);
+	phys_addrs[1] = 0x857000000;
+	xocl_info(&pdev->dev, " num %d, entry_sz %lld, phys_addrs[1] 0x%llx", num, entry_sz, phys_addrs[1]);
+
 	/* Save the reserve number for enable_remap*/
 	addr_translator->slot_num = num;
 	addr_translator->slot_sz = entry_sz;
@@ -195,6 +202,7 @@ static int addr_translator_set_address(struct platform_device *pdev, uint64_t ba
 		if (!addr)
 			return -EINVAL;
 
+		xocl_info(&pdev->dev, "i %d, addr 0x%llx", i, addr);
 		xocl_dr_reg_write32(xdev, (addr & 0xFFFFFFFF), &regs->page_table_phys[i].lo);
 		addr >>= 32;
 		xocl_dr_reg_write32(xdev, addr, &regs->page_table_phys[i].hi);
